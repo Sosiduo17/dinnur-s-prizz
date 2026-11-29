@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f1">
+  <meta name="description" content="Sana küçük bir sürprizim var…">
+  <title>Sana küçük bir not 💛</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #594956;
+      --pink: #f5b8c5;
+      --yellow: #ffd86e;
+      --cream: #fffaf3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: 28px;
+      color: var(--ink);
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      background: radial-gradient(ellipse at 50% 40%, #fffdf8 0%, #fff6f1 52%, #fce9ee 100%);
+    }
+    .garden { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
+    .daisy {
+      position: absolute;
+      left: var(--x);
+      top: var(--y);
+      font-size: var(--size);
+      opacity: var(--opacity, .75);
+      transform: rotate(var(--turn, 0deg));
+      animation: sway var(--speed, 5s) ease-in-out infinite alternate;
+      filter: drop-shadow(0 5px 8px #9b72851a);
+    }
+    @keyframes sway { from { translate: 0 -5px; rotate: -9deg; } to { translate: 0 7px; rotate: 9deg; } }
+    .card {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 590px);
+      padding: clamp(32px, 7vw, 62px) clamp(26px, 7vw, 64px);
+      text-align: center;
+      border: 1px solid #fff;
+      border-radius: 30px;
+      background: #ffffffc9;
+      box-shadow: 0 24px 80px #b77b8e22, inset 0 0 0 1px #f7e6e9;
+      backdrop-filter: blur(12px);
+      animation: arrive .9s cubic-bezier(.2,.8,.2,1) both;
+    }
+    @keyframes arrive { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .little-flower { font-size: 40px; margin-bottom: 12px; }
+    .eyebrow { margin: 0 0 12px; color: #b8798b; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    h1 { margin: 0; color: #765465; font-family: Georgia, "Times New Roman", serif; font-size: clamp(34px, 8vw, 52px); font-weight: 500; line-height: 1.15; }
+    .divider { width: 54px; height: 2px; margin: 25px auto; background: linear-gradient(90deg, transparent, #eab5bf, transparent); }
+    .message { margin: 0; font-size: clamp(16px, 4vw, 19px); line-height: 1.85; }
+    .signature { margin: 27px 0 0; color: #b8798b; font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-style: italic; }
+    .heart { display: inline-block; animation: heartbeat 1.5s ease-in-out infinite; }
+    @keyframes heartbeat { 50% { transform: scale(1.2); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <div class="garden" aria-hidden="true">
+    <span class="daisy" style="--x:7%;--y:12%;--size:52px;--turn:-18deg;--speed:4.7s">🌼</span>
+    <span class="daisy" style="--x:83%;--y:10%;--size:42px;--turn:14deg;--speed:5.4s">🌼</span>
+    <span class="daisy" style="--x:16%;--y:77%;--size:39px;--turn:9deg;--speed:4.2s">🌼</span>
+    <span class="daisy" style="--x:78%;--y:82%;--size:58px;--turn:-12deg;--speed:5.8s">🌼</span>
+    <span class="daisy" style="--x:47%;--y:5%;--size:27px;--opacity:.5;--speed:4.9s">🌼</span>
+    <span class="daisy" style="--x:3%;--y:47%;--size:30px;--opacity:.55;--speed:5.1s">🌼</span>
+    <span class="daisy" style="--x:91%;--y:52%;--size:34px;--opacity:.55;--speed:4.5s">🌼</span>
+    <span class="daisy" style="--x:52%;--y:92%;--size:29px;--opacity:.55;--speed:5.6s">🌼</span>
+  </div>
+  <main class="card">
+    <div class="little-flower" aria-hidden="true">🌼</div>
+    <p class="eyebrow">Sana küçük bir not</p>
+    <h1>İyi ki varsın,<br>güzelim.</h1>
+    <div class="divider" aria-hidden="true"></div>
+    <p class="message">
+      Hayatıma kattığın güzellikleri bazen kelimelerle anlatamıyorum.<br>
+      Gülüşün günümü güzelleştiriyor; sen yanımdayken her şey daha güzel.<br>
+      Bu papatyalar da sana olan sevgim kadar içten olsun istedim.<br><br>
+      Seni çok seviyorum. 💛
+    </p>
+    <p class="signature">Her zaman senin, <span class="heart">♥</span></p>
+  </main>
+</body>
+</html>
